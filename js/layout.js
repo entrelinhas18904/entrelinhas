@@ -56,7 +56,7 @@
           <li><a href="#">Anuncie</a></li><li><a href="#">Trabalhe Conosco</a></li>
         </ul></div>
         <div class="footer-col"><h3>Contato</h3><ul>
-          <li><a href="#">📧 turma15388@gmail.com</a></li><li><a href="#">📞 (11) 4002-8922</a></li>
+          <li><a href="#">📧 turma18904@gmail.com</a></li><li><a href="#">📞 (11) 4002-8922</a></li>
           <li><a href="#">📍 São Paulo, SP</a></li>
           <li><a href="https://www.instagram.com/entre_linhas_jornal/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
         </ul></div>
